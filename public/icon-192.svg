@@ -1,0 +1,13 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="192" height="192" rx="48" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+  <!-- Heart with Plus -->
+  <path d="M96 156L36 96C24 84 24 66 36 54C48 42 66 42 78 54L96 72L114 54C126 42 144 42 156 54C168 66 168 84 156 96L96 156Z" fill="white"/>
+  <rect x="88" y="36" width="16" height="60" rx="4" fill="white"/>
+  <rect x="66" y="58" width="60" height="16" rx="4" fill="white"/>
+</svg>
