@@ -1,0 +1,5 @@
+{
+  "appId": "com.healthhub.app",
+  "appName": "Health Hub",
+  "webDir": "dist"
+}
